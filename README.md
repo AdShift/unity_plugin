@@ -291,3 +291,6 @@ The example includes UI buttons to test all SDK features.
 
 Copyright © 2026 AdShift. All rights reserved.
 See [LICENSE](LICENSE) for details.
+
+The plugin's JSON helper is derived from MiniJSON (MIT License); see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
