@@ -65,7 +65,7 @@ namespace Adshift.Demo
             "INITIATED_CHECKOUT", "CONTENT_VIEW", "LIST_VIEW", "SEARCH",
             "COMPLETE_REGISTRATION", "LOGIN", "TUTORIAL_COMPLETION", 
             "SUBSCRIBE", "START_TRIAL", "LEVEL_ACHIEVED", "ACHIEVEMENT_UNLOCKED",
-            "SPENT_CREDIT", "RATE", "SHARE", "INVITE", "RE_ENGAGE", "UPDATE",
+            "SPENT_CREDITS", "RATE", "SHARE", "INVITE", "RE_ENGAGE", "UPDATE",
             "OPENED_FROM_PUSH", "TRAVEL_BOOKING", "AD_CLICK", "AD_VIEW"
         };
         private readonly string[] eventTypeValues = {
@@ -76,7 +76,7 @@ namespace Adshift.Demo
             AdshiftEventType.CompleteRegistration, AdshiftEventType.Login,
             AdshiftEventType.TutorialCompletion, AdshiftEventType.Subscribe,
             AdshiftEventType.StartTrial, AdshiftEventType.LevelAchieved,
-            AdshiftEventType.AchievementUnlocked, AdshiftEventType.SpentCredit,
+            AdshiftEventType.AchievementUnlocked, AdshiftEventType.SpentCredits,
             AdshiftEventType.Rate, AdshiftEventType.Share, AdshiftEventType.Invite,
             AdshiftEventType.ReEngage, AdshiftEventType.Update,
             AdshiftEventType.OpenedFromPushNotification, AdshiftEventType.TravelBooking,

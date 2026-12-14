@@ -105,7 +105,13 @@ namespace Adshift.Models
         /// <summary>
         /// User spent credits/currency.
         /// </summary>
-        public const string SpentCredit = "as_spent_credits";
+        public const string SpentCredits = "as_spent_credits";
+
+        /// <summary>
+        /// Old name of <see cref="SpentCredits"/>, with the same value.
+        /// </summary>
+        [System.Obsolete("Use SpentCredits")]
+        public const string SpentCredit = SpentCredits;
 
         // ============ Engagement Events ============
 
@@ -205,7 +211,7 @@ namespace Adshift.Models
             // Gaming
             LevelAchieved,
             AchievementUnlocked,
-            SpentCredit,
+            SpentCredits,
             // Engagement
             Rate,
             Share,
